@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #2a0a18; /* Deep dark background */
+  --color-brand-primary: #e11d48; /* Vibrant Rose/Red */
+  --color-brand-accent: #fbbf24; /* Warm Gold/Amber */
+  --color-brand-light: #fff1f2; /* Soft rose tint for light sections */
+}
